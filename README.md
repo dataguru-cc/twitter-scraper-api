@@ -2,14 +2,14 @@
 
 Scrape X (Twitter) with a JSON API. This repo has working Python examples for DataGuru's X (Twitter) scraper APIs: X (Twitter) Profile, X (Twitter) Search and X (Twitter) Trends.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.001 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0025 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## X (Twitter) APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
 | [X (Twitter) Profile](#x-twitter-profile) | Get a public X (Twitter) profile: name, handle, bio, followers, following, verified status, and profile picture. | $0.0025 | [https://dataguru.cc/apis/x-profile/](https://dataguru.cc/apis/x-profile/) |
-| [X (Twitter) Search](#x-twitter-search) | Search X (Twitter) posts and accounts by keyword or query. | $0.001 | [https://dataguru.cc/apis/x-search/](https://dataguru.cc/apis/x-search/) |
+| [X (Twitter) Search](#x-twitter-search) | Search X (Twitter) posts and accounts by keyword or query. | $0.0028 | [https://dataguru.cc/apis/x-search/](https://dataguru.cc/apis/x-search/) |
 | [X (Twitter) Trends](#x-twitter-trends) | Get trending hashtags, topics, and discussions on X (Twitter) by country or worldwide. | $0.003 | [https://dataguru.cc/apis/x-trends/](https://dataguru.cc/apis/x-trends/) |
 
 ## Quick start
@@ -108,7 +108,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search X (Twitter) posts and accounts by keyword or query.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/x/search`
-- Price: $0.001 per successful request ($1.00 per 1,000)
+- Price: $0.0028 per request ($2.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/x-search/
 - Documentation: https://dataguru.cc/documentation/x-search/

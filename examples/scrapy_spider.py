@@ -2,7 +2,7 @@
 
 Runs DataGuru's X (Twitter) APIs and prints the JSON they return:
   - X (Twitter) Profile: $0.0025 per successful request ($2.50 per 1,000)
-  - X (Twitter) Search: $0.001 per successful request ($1.00 per 1,000)
+  - X (Twitter) Search: $0.0028 per request ($2.80 per 1,000)
   - X (Twitter) Trends: $0.003 per successful request ($3.00 per 1,000)
 
 Setup:
