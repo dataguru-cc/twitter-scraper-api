@@ -46,7 +46,7 @@ Get a public X (Twitter) profile: name, handle, bio, followers, following, verif
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/x/profile`
 - Price: $0.0031 per successful request ($3.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/x-profile/
 - Documentation: https://dataguru.cc/documentation/x-profile/
 
@@ -109,7 +109,7 @@ Search X (Twitter) posts and accounts by keyword or query.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/x/search`
 - Price: $0.0028 per request ($2.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/x-search/
 - Documentation: https://dataguru.cc/documentation/x-search/
 
@@ -197,7 +197,7 @@ Get trending hashtags, topics, and discussions on X (Twitter) by country or worl
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/x/trends`
 - Price: $0.0165 per successful request ($16.50 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/x-trends/
 - Documentation: https://dataguru.cc/documentation/x-trends/
 
